@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Reusable mode selector shown at the top of every fragment.
+     Big enough that no user could plausibly miss it, plus a status line
+     that reflects the actual VoiceChanger.shared().mode value. -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:parentTag="LinearLayout">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/modeButton"
+        style="@style/AnonBtn"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:textSize="18sp"
+        android:text="[ VOICE MODE: OFF ]" />
+
+    <TextView
+        android:id="@+id/modeStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="monospace"
+        android:textSize="11sp"
+        android:letterSpacing="0.15"
+        android:textColor="@color/anon_mid"
+        android:gravity="center"
+        android:paddingTop="6dp"
+        android:paddingBottom="12dp"
+        android:text="DSP: PASS-THROUGH (no distortion)" />
+</merge>

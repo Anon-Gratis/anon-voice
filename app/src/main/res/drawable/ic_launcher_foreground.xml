@@ -1,0 +1,69 @@
+<!-- Adaptive icon foreground: stylized half-mask in anon green on transparent.
+     Hand-translated from /tmp/anon-icons/voice.svg. Background supplied by
+     ic_launcher_background.xml (#000000). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- CRT corner brackets -->
+    <path android:strokeColor="#00C853" android:strokeWidth="10" android:strokeLineCap="square"
+        android:pathData="M44,108 L44,44 L108,44" />
+    <path android:strokeColor="#00C853" android:strokeWidth="10" android:strokeLineCap="square"
+        android:pathData="M404,44 L468,44 L468,108" />
+    <path android:strokeColor="#00C853" android:strokeWidth="10" android:strokeLineCap="square"
+        android:pathData="M468,404 L468,468 L404,468" />
+    <path android:strokeColor="#00C853" android:strokeWidth="10" android:strokeLineCap="square"
+        android:pathData="M108,468 L44,468 L44,404" />
+
+    <!-- // brand tag -->
+    <path android:strokeColor="#00C853" android:strokeWidth="10" android:strokeLineCap="square"
+        android:pathData="M62,98 L86,68" />
+    <path android:strokeColor="#00C853" android:strokeWidth="10" android:strokeLineCap="square"
+        android:pathData="M86,98 L110,68" />
+
+    <!-- Domino-style half-mask. Single path with even-odd fill so the eye holes
+         are transparent. The outer shape covers the upper face; the two inner
+         subpaths are the cutouts for the eyes. -->
+    <path
+        android:fillColor="#00C853"
+        android:fillType="evenOdd"
+        android:pathData="M96,200
+                          Q96,168 144,168
+                          L220,168
+                          Q256,168 256,184
+                          Q256,168 292,168
+                          L368,168
+                          Q416,168 416,200
+                          L416,280
+                          Q416,332 360,332
+                          Q304,332 280,296
+                          Q256,268 232,296
+                          Q208,332 152,332
+                          Q96,332 96,280 Z
+                          M168,224
+                          Q168,208 192,208
+                          L224,208
+                          Q240,208 240,224
+                          L240,252
+                          Q240,268 224,268
+                          L192,268
+                          Q168,268 168,252 Z
+                          M272,224
+                          Q272,208 288,208
+                          L320,208
+                          Q344,208 344,224
+                          L344,252
+                          Q344,268 320,268
+                          L288,268
+                          Q272,268 272,252 Z" />
+
+    <!-- Strap stubs -->
+    <path android:strokeColor="#00C853" android:strokeWidth="4" android:strokeLineCap="round"
+        android:fillAlpha="0.55" android:strokeAlpha="0.55"
+        android:pathData="M56,240 L96,240" />
+    <path android:strokeColor="#00C853" android:strokeWidth="4" android:strokeLineCap="round"
+        android:fillAlpha="0.55" android:strokeAlpha="0.55"
+        android:pathData="M416,240 L456,240" />
+</vector>

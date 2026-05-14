@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="anon_black">#FF000000</color>
+    <color name="anon_dim">#FF1A1A1A</color>
+    <color name="anon_mid">#FF888888</color>
+    <color name="anon_white">#FFE5E5E5</color>
+    <color name="anon_green">#FF00C853</color>
+    <color name="anon_red">#FFFF5252</color>
+    <color name="ic_launcher_background">#000000</color>
+</resources>

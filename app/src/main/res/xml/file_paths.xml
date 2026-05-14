@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Voice memos live in cacheDir/voicememos; share-sheet exposes them
+         via FileProvider with read-only URI permission. -->
+    <cache-path name="voicememos" path="voicememos/" />
+    <!-- Anonymized imports go in cacheDir/imports. -->
+    <cache-path name="imports" path="imports/" />
+</paths>

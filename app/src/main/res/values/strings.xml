@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- app_name is supplied by resValue in build.gradle -->
+
+    <string name="tab_live">LIVE</string>
+    <string name="tab_record">RECORD</string>
+    <string name="tab_import">IMPORT</string>
+
+    <string name="voice_mode">Voice mode</string>
+    <string name="voice_mode_off">OFF (no change)</string>
+    <string name="voice_mode_robot">ROBOT (strongest)</string>
+    <string name="voice_mode_mask">MASK (humanish)</string>
+    <string name="voice_mode_anonymous">ANONYMOUS (V/whistleblower)</string>
+
+    <string name="route_auto">AUTO (system default)</string>
+    <string name="route_phone">PHONE (mic + speaker)</string>
+    <string name="route_bluetooth">BLUETOOTH (SCO headset)</string>
+
+    <string name="live_start">[ START ]</string>
+    <string name="live_stop">[ STOP ]</string>
+    <string name="live_status_idle">Tap START to begin live processing.</string>
+    <string name="live_status_running">Live. Your mic is being processed and played back.</string>
+    <string name="live_status_routing">Routing: %1$s</string>
+
+    <string name="record_start">[ RECORD ]</string>
+    <string name="record_stop">[ STOP &amp; SAVE ]</string>
+    <string name="record_status_idle">Tap RECORD to capture a processed voice memo.</string>
+    <string name="record_status_running">Recording… (%1$d s)</string>
+    <string name="record_status_saved">Saved: %1$s</string>
+    <string name="record_share">[ SHARE ]</string>
+
+    <string name="import_pick">[ PICK AUDIO FILE ]</string>
+    <string name="import_status_idle">Pick an audio file (wav/m4a/mp3/aac) to apply the voice mode.</string>
+    <string name="import_status_decoding">Decoding %1$s …</string>
+    <string name="import_status_processing">Processing (%1$d %%) …</string>
+    <string name="import_status_saved">Anonymized: %1$s</string>
+
+    <string name="perm_needed_mic">Microphone permission is required for live and record modes.</string>
+    <string name="bt_unavailable">No paired Bluetooth headset found.</string>
+    <string name="bt_connecting">Switching to Bluetooth headset…</string>
+</resources>

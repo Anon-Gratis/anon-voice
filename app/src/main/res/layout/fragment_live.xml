@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@color/anon_black">
+
+    <gratis.anon.voice.ModeBar
+        android:id="@+id/modeBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="// LIVE — real-time mic → output"
+        android:textColor="@color/anon_green"
+        android:fontFamily="monospace"
+        android:textSize="14sp"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ROUTE"
+        android:textColor="@color/anon_mid"
+        android:fontFamily="monospace"
+        android:textSize="11sp"
+        android:letterSpacing="0.18"
+        android:layout_marginBottom="6dp"/>
+
+    <RadioGroup
+        android:id="@+id/routeGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="24dp">
+        <RadioButton
+            android:id="@+id/routeAuto"
+            android:text="@string/route_auto"
+            android:textColor="@color/anon_white"
+            android:fontFamily="monospace"
+            android:buttonTint="@color/anon_green"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <RadioButton
+            android:id="@+id/routePhone"
+            android:text="@string/route_phone"
+            android:textColor="@color/anon_white"
+            android:fontFamily="monospace"
+            android:buttonTint="@color/anon_green"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <RadioButton
+            android:id="@+id/routeBt"
+            android:text="@string/route_bluetooth"
+            android:textColor="@color/anon_white"
+            android:fontFamily="monospace"
+            android:buttonTint="@color/anon_green"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </RadioGroup>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnStart"
+        style="@style/AnonBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/live_start"/>
+
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/anon_mid"
+        android:fontFamily="monospace"
+        android:textSize="13sp"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginTop="20dp"
+        android:text="@string/live_status_idle"/>
+
+</LinearLayout>
